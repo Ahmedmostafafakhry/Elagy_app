@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "591347826816",
+    "project_id": "dashboared-62321",
+    "storage_bucket": "dashboared-62321.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:591347826816:android:5810ee54b46cfe4d4c2665",
+        "android_client_info": {
+          "package_name": "com.example.elagy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEQaVWIxSOWPNqVGIvVtpZucgzxF0hP-8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
